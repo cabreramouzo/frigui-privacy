@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soporte — Frigui</title>
+  <meta name="description" content="Ayuda y contacto de Frigui, la app de registro de temperaturas de neveras para pequeños negocios.">
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1c1c1e; --muted: #6b6b70; --accent: #0a84ff;
+      --card: #f5f5f7; --border: #e2e2e6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000; --fg: #f2f2f7; --muted: #9a9aa0; --accent: #0a84ff;
+        --card: #1c1c1e; --border: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; font-size: 17px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
+    header { text-align: center; padding: 24px 0 8px; }
+    .badge {
+      display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 8px;
+    }
+    h1 { font-size: 28px; line-height: 1.2; margin: 4px 0 6px; }
+    .lead { color: var(--muted); font-size: 16px; margin: 0 auto; max-width: 520px; }
+    h2 { font-size: 18px; margin: 30px 0 6px; }
+    p { margin: 8px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px; margin: 24px 0; text-align: center;
+    }
+    .contact .email { font-size: 20px; font-weight: 600; }
+    .faq { border-top: 1px solid var(--border); margin-top: 28px; padding-top: 8px; }
+    footer {
+      margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 14px; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Frigui</span>
+      <h1>Soporte</h1>
+      <p class="lead">
+        Frigui te ayuda a registrar las temperaturas de tus neveras y
+        congeladores para cumplir con la normativa APPCC. ¿Necesitas ayuda?
+      </p>
+    </header>
+
+    <div class="contact">
+      <p>Escríbenos y te respondemos lo antes posible:</p>
+      <p class="email"><a href="mailto:cabreramouzo@outlook.com">cabreramouzo@outlook.com</a></p>
+    </div>
+
+    <div class="faq">
+      <h2>¿Cómo registro una temperatura?</h2>
+      <p>
+        Usa el <strong>registro rápido</strong> (el botón del rayo) para apuntar
+        la temperatura de todas tus neveras de una vez, o entra en una nevera y
+        pulsa <strong>Añadir temperatura</strong>.
+      </p>
+
+      <h2>¿Puedo registrar con Siri?</h2>
+      <p>
+        Sí. Di: <em>«Registra una temperatura en Frigui»</em> (o
+        <em>«Log a temperature in Frigui»</em> en inglés) y sigue las
+        indicaciones, sin abrir la app.
+      </p>
+
+      <h2>¿Cómo genero un informe para una inspección?</h2>
+      <p>
+        En <strong>Más → Informes</strong> elige la nevera y el rango de fechas y
+        genera un <strong>PDF</strong>. También puedes exportar tus datos en
+        <strong>CSV</strong> o <strong>JSON</strong> cuando quieras.
+      </p>
+
+      <h2>¿Qué incluye la versión Pro? ¿Cómo restauro mi compra?</h2>
+      <p>
+        Pro es una <strong>compra única</strong> (sin suscripciones): informes
+        ilimitados, umbrales personalizados por nevera, avisos avanzados y widget.
+        Si cambias de dispositivo, pulsa <strong>Restaurar compras</strong> en la
+        pantalla de la versión Pro.
+      </p>
+
+      <h2>¿Dónde se guardan mis datos?</h2>
+      <p>
+        Todo se guarda <strong>en tu dispositivo</strong>, y en tu iCloud personal
+        si activas la sincronización. No tenemos servidores ni acceso a tus datos.
+        Más detalles en nuestra
+        <a href="./">política de privacidad</a>.
+      </p>
+
+      <h2>¿Cómo elimino mis datos?</h2>
+      <p>
+        Al borrar la app se eliminan todos los datos locales. Si usas iCloud,
+        puedes borrarlos desde Ajustes → [tu nombre] → iCloud → Gestionar
+        almacenamiento.
+      </p>
+    </div>
+
+    <footer>
+      Frigui — Registro de temperaturas para neveras y congeladores.
+    </footer>
+  </div>
+</body>
+</html>
